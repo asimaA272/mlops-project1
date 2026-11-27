@@ -1,5 +1,15 @@
 .dk/
+<<<<<<< HEAD
 .git
 .gitignore
 __pycache__/
 *.pyc
+=======
+.jenkins-venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+>>>>>>> 40275ecb3e5cdf1f3379f279fca245d9584f8e4b
